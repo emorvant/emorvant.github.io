@@ -41,7 +41,7 @@ __A runner-up award__ of the "[Prix de thèse AFIA 2014](https://afia.asso.fr/le
 
 - __<titre>On the Disintegration of the Stochastic Majority Vote: From PAC-Bayesian Bounds to a Self-Bounding Algorithm</titre>__ \- Julien Bastian; Benjamin Leblanc ; Pascal Germain ; Amaury Habrard ; Guillaume Metzler ; Emilie Morvant ; Paul Viallard\
 Transactions on Machine Learning Research (TMLR), __2026__, (to appear)\
-[pdf](https://hal.science/hal-05734573) [bibtex](https://hal.science/hal-05734573/bibtex)
+[pdf](https://hal.science/hal-05734573) [bibtex](https://hal.science/hal-05734573/bibtex) [code](https://github.com/JulienBastian/Disintegrated_SMV)
 
 - __<titre>A General Framework for the Practical Disintegration of PAC-Bayesian Bounds</titre>__ \- Paul Viallard ; Pascal Germain ; Amaury Habrard ; Emilie Morvant\
  Machine Learning Journal (MLJ), 113:519–604, __2024__, DOI : 10.1007/s10994-023-06391-0 _(presented also at ECML-PKDD 2023)_\
