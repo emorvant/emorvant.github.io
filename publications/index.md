@@ -84,7 +84,7 @@ European Conference on Machine Learning and Principles and Practice of Knowledge
 - __<titre>A Theoretically Grounded Extension of Universal Attacks from the Attacker's Viewpoint</titre>__ \- 
  Jordan Patracone ; Paul Viallard ; Emilie Morvant ; Gilles Gasso ; Amaury Habrard ; Stéphane Canu\
    European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML-PKDD), __2024__\
-   [pdf](https://hal.science/hal-03615461) [bibtex](https://hal.science/hal-03615461v3/bibtex)
+   [pdf](https://hal.science/hal-03615461) [bibtex](https://hal.science/hal-03615461v3/bibtex) [code](\url{https://github.com/JordanFrecon/guap)
 
 - __<titre>Leveraging PAC-Bayes Theory and Gibbs Distributions for Generalization Bounds with Complexity Measures</titre>__ \- Paul Viallard ; Rémi Emonet ; Amaury Habrard ; Emilie Morvant ; Valentina Zantedeschi\
     International Conference on Artificial Intelligence and Statistics (AISTATS), __2024__\
@@ -308,7 +308,7 @@ French Conference on Machine Learning (CAp 2011), __2011__, Chambéry, France.
 # Research Reports--- not (yet) published
 
 - __<titre>PAC-Bayesian Generalization Guarantees for Fairness on Stochastic and Deterministic Classifiers</titre>__ \-  Julien Bastian ; Benjamin Leblanc ; Pascal Germain ; Amaury Habrard ; Christine Largeron ; Guillaume Metzler ; Emilie Morvant ; Paul Viallard\
-[research report (2026)](https://arxiv.org/abs/2602.11722) 
+[research report (2026)](https://arxiv.org/abs/2602.11722) [code](https://github.com/JulienBastian/Disintegrated_SMV)
 
 - __<titre>PAC-Bayesian Theorems for Domain Adaptation with Specialization to Linear Classifiers</titre>__ \-  Pascal Germain ; Amaury Habrard ; François Laviolette ; Emilie Morvant\
 [research report (2015)](https://arxiv.org/abs/1503.06944) _Extended version of our ICML'13_
