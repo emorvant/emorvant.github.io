@@ -39,9 +39,12 @@ __A runner-up award__ of the "[Prix de thèse AFIA 2014](https://afia.asso.fr/le
 
 # International Journals
 
+- __<titre>On the Disintegration of the Stochastic Majority Vote: From PAC-Bayesian Bounds to a Self-Bounding Algorithm</titre>__ \- Julien Bastian; Benjamin Leblanc ; Pascal Germain ; Amaury Habrard ; Guillaume Metzler ; Emilie Morvant ; Paul Viallard\
+Transactions on Machine Learning Research (TMLR) _(to appear)_
+
 - __<titre>A General Framework for the Practical Disintegration of PAC-Bayesian Bounds</titre>__ \- Paul Viallard ; Pascal Germain ; Amaury Habrard ; Emilie Morvant\
  Machine Learning Journal (MLJ), 113:519–604, __2024__, DOI : 10.1007/s10994-023-06391-0 _(presented also at ECML-PKDD 2023)_\
-   [published version](https://doi.org/10.1007/s10994-023-06391-0) [research report](https://arxiv.org/abs/2102.08649)  [bibtex](https://scholar.googleusercontent.com/scholar.bib?q=info:lRFqn4QPsEQJ:scholar.google.com/&output=citation&scisdr=ClERauccEO2dyynmGX0:AFWwaeYAAAAAZo_gAX0-BXVrMcH-1fqZuasPEQc&scisig=AFWwaeYAAAAAZo_gAYAnnAg6i65nnOhK9QYdp4I&scisf=4&ct=citation&cd=-1&hl=fr)
+   [published version](https://doi.org/10.1007/s10994-023-06391-0) [research report](https://arxiv.org/abs/2102.08649)  [bibtex](https://hal.science/hal-03143025v3/bibtex)
 
 - __<titre>Metric Learning from Imbalanced Data with Generalization Guarantees</titre>__ \- Léo Gautheron ; Amaury Habrard ; Emilie Morvant ; Marc Sebban\
     Pattern Recognition Letters (PRL), 133:298-304, __2020__, DOI : 10.1016/j.patrec.2020.03.008\
