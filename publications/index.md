@@ -84,7 +84,7 @@ European Conference on Machine Learning and Principles and Practice of Knowledge
 - __<titre>A Theoretically Grounded Extension of Universal Attacks from the Attacker's Viewpoint</titre>__ \- 
  Jordan Patracone ; Paul Viallard ; Emilie Morvant ; Gilles Gasso ; Amaury Habrard ; Stéphane Canu\
    European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML-PKDD), __2024__\
-   [pdf](https://hal.science/hal-03615461) [bibtex](https://hal.science/hal-03615461v3/bibtex) [code](\url{https://github.com/JordanFrecon/guap)
+   [pdf](https://hal.science/hal-03615461) [bibtex](https://hal.science/hal-03615461v3/bibtex) [code](https://github.com/JordanFrecon/guap)
 
 - __<titre>Leveraging PAC-Bayes Theory and Gibbs Distributions for Generalization Bounds with Complexity Measures</titre>__ \- Paul Viallard ; Rémi Emonet ; Amaury Habrard ; Emilie Morvant ; Valentina Zantedeschi\
     International Conference on Artificial Intelligence and Statistics (AISTATS), __2024__\
